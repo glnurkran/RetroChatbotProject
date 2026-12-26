@@ -1,0 +1,12 @@
+# Gizli bilgiler (API anahtarı)
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE / araç ayarları (makineye özel)
+.idea/
+.claude/

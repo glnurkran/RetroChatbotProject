@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pageTitle">RETRO-BOT 1995 :: Yapay Zeka Asistanı</title>
+    <meta name="description" content="1995 yılında yaşayan yapay zeka asistanı RETRO-BOT ile sohbet edin!">
+    <link rel="stylesheet" href="/static/style.css?v=2">
+</head>
+<body>
+
+    <!-- =====================================================
+         MOD DEĞİŞTİRME BUTONU (1995 <-> 2030)
+    ====================================================== -->
+    <button id="modeToggle" class="mode-toggle" onclick="toggleMode()" title="Zamanda yolculuk yap">
+        🚀 MODERNLEŞTİR
+    </button>
+
+    <!-- Zaman yolculuğu geçiş efekti -->
+    <div id="timeWarp" class="time-warp" aria-hidden="true">
+        <span id="timeWarpText">1995 → 2030</span>
+    </div>
+
+    <!-- =====================================================
+         ÜSTTEKI GÖKKUŞAĞİ KAYDIRMA YAZISI (Marquee)
+         90'ların olmazsa olmazı!
+    ====================================================== -->
+    <div class="marquee-banner retro-only">
+        <marquee behavior="scroll" direction="left" scrollamount="4">
+            🌟 RETRO-BOT 1995'E HOŞ GELDİNİZ! 🌟 &nbsp;&nbsp;&nbsp;
+            ★ EN YENİ MODEM HIZİ: 56K BPS ★ &nbsp;&nbsp;&nbsp;
+            🖥️ WINDOWS 95 ÇIKTI! BU MUHTEŞEM! 🖥️ &nbsp;&nbsp;&nbsp;
+            ☎️ DİAL-UP İNTERNET: GELECEĞİN TEKNOLOJİSİ! ☎️ &nbsp;&nbsp;&nbsp;
+            🎮 DOOM II EN İYİ OYUN! 🎮 &nbsp;&nbsp;&nbsp;
+            ✉️ E-MAİL: POSTA KUTUNUZU KONTROL EDİN! ✉️ &nbsp;&nbsp;&nbsp;
+            🌐 NETSCAPE NAVIGATOR İLE İNTERNET KEŞFEDIN! 🌐
+        </marquee>
+    </div>
+
+    <!-- Ana Konteyner -->
+    <div class="main-container">
+
+        <!-- =====================================================
+             SİTE BAŞLIĞI
+        ====================================================== -->
+        <header class="site-header retro-only">
+            <h1 class="site-title">★ RETRO-BOT 1995 ★</h1>
+            <p class="site-subtitle">:: Türkiye'nin İlk Yapay Zeka Asistanı ::</p>
+            <hr class="retro">
+            <p style="font-family: 'VT323', monospace; font-size: 16px; color: #00FF00;">
+                Durum: <span class="blink">● ÇEVRİMİÇİ</span>
+                &nbsp;&nbsp;|&nbsp;&nbsp;
+                Tarih: <strong style="color: #FFFF00;">15 Kasım 1995</strong>
+                &nbsp;&nbsp;|&nbsp;&nbsp;
+                Modem: <strong style="color: #00FFFF;">56K BAĞLANDI</strong>
+            </p>
+        </header>
+
+        <!-- ------- 2030 BAŞLIĞI ------- -->
+        <header class="future-header future-only">
+            <div class="future-brand">
+                <span class="future-logo">◆</span>
+                <div>
+                    <h1 class="future-title">NOVA</h1>
+                    <p class="future-subtitle">Kişisel Yapay Zeka Asistanın · v12.4</p>
+                </div>
+            </div>
+            <div class="future-status">
+                <span class="status-pill"><span class="status-dot"></span>Nöral senkron aktif</span>
+                <span class="status-pill">📅 15 Kasım 2030</span>
+                <span class="status-pill">📶 6G · 1.2 Tbps</span>
+            </div>
+        </header>
+
+        <!-- =====================================================
+             UNDER CONSTRUCTION (90'ların klasiği!)
+        ====================================================== -->
+        <div class="under-construction retro-only">
+            <span class="construction-icon">⚙️</span>
+            <span>!! BU SAYFA YAPIM AŞAMASINDADIR !! &nbsp; SOON™ TAMAMLANACAK!</span>
+            <span class="construction-icon">⚙️</span>
+        </div>
+
+        <!-- =====================================================
+             ANA İÇERİK: SOL PANEL + CHAT ALANI
+        ====================================================== -->
+        <div class="content-grid">
+
+            <!-- ------- SOL BİLGİ PANELI ------- -->
+            <aside class="left-panel retro-only">
+
+                <!-- Hit Counter -->
+                <div class="hit-counter">
+                    <div>ZİYARETÇİ SAYACI</div>
+                    <span class="counter-display" id="hitCount">0000000</span>
+                    <div>kişi ziyaret etti!</div>
+                </div>
+
+                <!-- 1995 Bilgi Kutusu -->
+                <div class="info-box" style="margin-top: 10px;">
+                    <h3>📡 1995 HABERLERİ</h3>
+                    <ul>
+                        <li>Windows 95 çıktı!</li>
+                        <li>Toy Story vizyonda!</li>
+                        <li>Netscape #1</li>
+                        <li>Y2K korkusu!</li>
+                        <li>56K modem!</li>
+                        <li>Tarkan albüm!</li>
+                    </ul>
+                </div>
+
+                <!-- En İyi Teknoloji -->
+                <div class="info-box">
+                    <h3>💾 TOP TEKNOLOJİ</h3>
+                    <ul>
+                        <li>Pentium 90MHz</li>
+                        <li>8 MB RAM</li>
+                        <li>500MB HDD</li>
+                        <li>CD-ROM x4</li>
+                        <li>SVGA Ekran</li>
+                    </ul>
+                </div>
+
+                <!-- Netscape Rozeti -->
+                <div class="netscape-badge">
+                    🌐 EN İYİ GÖRÜNTÜ İÇİN<br><br>
+                    <strong>NETSCAPE</strong><br>
+                    <strong>NAVIGATOR 3.0</strong><br><br>
+                    kullanın!<br>
+                    800x600 çözünürlük
+                </div>
+
+            </aside>
+
+            <!-- ------- 2030 SOL PANEL ------- -->
+            <aside class="future-panel future-only">
+                <div class="glass-card">
+                    <h3>Gündem · 2030</h3>
+                    <ul>
+                        <li>Artemis Ay üssü genişliyor</li>
+                        <li>Hava taksileri İstanbul'da</li>
+                        <li>6G ağlar yaygınlaştı</li>
+                        <li>Kuantum bulut herkese açık</li>
+                    </ul>
+                </div>
+                <div class="glass-card">
+                    <h3>Cihazların</h3>
+                    <ul>
+                        <li>AR gözlük · Bağlı</li>
+                        <li>Nöral bileklik · %87</li>
+                        <li>Ev asistanı · Çevrimiçi</li>
+                    </ul>
+                </div>
+                <div class="glass-card stat-card">
+                    <span class="stat-value" id="futureLatency">0.4 ms</span>
+                    <span class="stat-label">Nöral gecikme</span>
+                </div>
+            </aside>
+
+            <!-- ------- CHAT ALANI ------- -->
+            <main class="chat-panel">
+
+                <!-- Chat Penceresi -->
+                <div class="chat-window" id="chatWindow">
+                    <!-- Mesajlar buraya JavaScript ile eklenir -->
+                    <div class="typing-indicator" id="typingIndicator">
+                        ▶ RETRO-BOT yazıyor... BZZZT... ▌
+                    </div>
+                </div>
+
+                <!-- Mesaj Giriş Alanı -->
+                <div class="input-section">
+                    <div class="input-row">
+                        <span class="input-label">C:\&gt;</span>
+                        <input
+                            type="text"
+                            id="messageInput"
+                            placeholder="Mesajınızı buraya yazın ve ENTER'a basın..."
+                            autocomplete="off"
+                            spellcheck="false"
+                        >
+                        <button id="sendBtn" onclick="sendMessage()">
+                            GÖNDER ►
+                        </button>
+                    </div>
+                    <button id="resetBtn" onclick="resetChat()">
+                        🔄 YENİ SOHBET BAŞLAT (SİSTEMİ YENİDEN BAŞLAT)
+                    </button>
+                </div>
+
+            </main>
+
+        </div><!-- /content-grid -->
+
+        <!-- =====================================================
+             ALT BÖLÜM (Footer)
+        ====================================================== -->
+        <hr class="retro retro-only" style="margin-top: 15px;">
+
+        <footer class="site-footer retro-only">
+            <p>★ RETRO-BOT 1995 © 1995 Tüm Hakları Saklıdır ★</p>
+            <p style="margin-top: 5px; color: #555555;">
+                Bu sayfa 800x600 çözünürlük ve Netscape Navigator 3.0 ile en iyi görünür.
+                &nbsp;|&nbsp; Toplam yükleme süresi: 47 saniye (modem hızına göre değişir)
+            </p>
+            <p style="margin-top: 5px;">
+                <span class="blink" style="font-size: 10px;">★ GERİ BİLDİRİM İÇİN: retrobot@aol.com ★</span>
+            </p>
+        </footer>
+
+        <footer class="future-footer future-only">
+            NOVA © 2030 · Gizliliğin uçtan uca kuantum şifreli · Karbon-nötr veri merkezlerinde çalışır
+        </footer>
+
+    </div><!-- /main-container -->
+
+    <!-- =====================================================
+         ALT KAYDIRMA YAZISI
+    ====================================================== -->
+    <div class="marquee-banner retro-only" style="margin-top: 10px;">
+        <marquee behavior="scroll" direction="right" scrollamount="3">
+            💾 DİSKET FORMATLAMAK İÇİN: FORMAT A: &nbsp;&nbsp;&nbsp;
+            🖨️ YAZICI HAZIR: LPT1 &nbsp;&nbsp;&nbsp;
+            📺 AltaVista'da ARAMA YAPIN! &nbsp;&nbsp;&nbsp;
+            🎵 WAV DOSYASI ÇALINIYOR: TADA.WAV &nbsp;&nbsp;&nbsp;
+            ⌛ LÜTFEN BEKLEYİN... DOSYA İNDİRİLİYOR (3/47 MB) &nbsp;&nbsp;&nbsp;
+            📱 PAGER NUMARASI: 0532-XXX-XXXX
+        </marquee>
+    </div>
+
+    <!-- JavaScript dosyası -->
+    <script src="/static/script.js?v=3"></script>
+
+</body>
+</html>
