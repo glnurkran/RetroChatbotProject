@@ -5,6 +5,10 @@ Tek tıkla 2030'a "zaman yolculuğu" yapıp fütüristik asistan **NOVA**'ya da 
 
 Backend **FastAPI**, yapay zeka tarafı **Google Gemini API**, arayüz ise saf HTML/CSS/JavaScript.
 
+| 🕹️ RETRO-BOT · 1995 | ✨ NOVA · 2030 |
+|---|---|
+| ![1995 modu](docs/retro-1995.jpg) | ![2030 modu](docs/nova-2030.jpg) |
+
 ## ✨ Özellikler
 
 - **İki kişilik / iki tema**
@@ -26,6 +30,7 @@ RetroChatbotProject/
 │   ├── chatbot.py         # Gemini entegrasyonu, kişilikler, model yedekleme
 │   ├── requirements.txt   # Python bağımlılıkları
 │   └── .env.example       # API anahtarı şablonu
+├── docs/                  # Ekran görüntüleri
 └── frontend/
     ├── index.html
     ├── style.css
@@ -98,3 +103,7 @@ Etkileşimli API belgeleri: **http://localhost:8000/docs**
 - Sohbet geçmişi sunucu belleğinde tutulur: sunucu yeniden başlayınca silinir ve tüm
   kullanıcılar için ortaktır. Proje tek kişilik / yerel kullanım için tasarlanmıştır.
 - Gemini tarafı yoğun olduğunda cevaplar gecikebilir; bu durumda bot yedek modellere geçer.
+
+## 📄 Lisans
+
+[MIT](LICENSE)
